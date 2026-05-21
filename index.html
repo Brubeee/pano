@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Chapters of Becoming | Manan Bhambhani</title>
+    <meta
+      name="description"
+      content="An immersive cinematic portfolio experience for Manan Bhambhani."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="experience"></canvas>
+
+      <div class="grain"></div>
+      <div class="vignette"></div>
+
+      <section class="hero active" id="hero">
+        <p class="eyebrow">Interactive Portfolio Experience</p>
+        <h1>Chapters of Becoming</h1>
+        <p class="hero-copy">
+          A cinematic journey through the pressure, discipline, curiosity,
+          leadership, and creative ambition that shaped Manan Bhambhani.
+        </p>
+        <div class="hero-actions">
+          <button id="startButton" class="primary-button">Enter the Memory Corridor</button>
+          <button id="motionButton" class="ghost-button">Reduced Motion: Off</button>
+        </div>
+        <p class="hero-footnote">
+          Built as one continuous world. Click, scroll, or use arrow keys to travel.
+        </p>
+      </section>
+
+      <aside class="hud" id="hud">
+        <div class="hud-top">
+          <div>
+            <p class="eyebrow" id="sectionLabel">Journey State</p>
+            <h2 id="chapterTitle">Memory Corridor</h2>
+          </div>
+          <div class="chapter-counter" id="chapterCounter">Hub</div>
+        </div>
+
+        <p class="chapter-tagline" id="chapterTagline">
+          Travel through moments that shaped discipline, voice, and creative identity.
+        </p>
+
+        <div class="chapter-panel">
+          <p class="panel-label">Narration</p>
+          <p class="chapter-story" id="chapterStory">
+            Suspended in this corridor are the moments that defined how Manan thinks,
+            builds, competes, and grows.
+          </p>
+        </div>
+
+        <div class="chapter-panel">
+          <p class="panel-label">Achievement Focus</p>
+          <ul class="chapter-facts" id="chapterFacts"></ul>
+        </div>
+
+        <div class="hud-actions">
+          <button id="enterButton" class="primary-button" disabled>Choose a Chapter</button>
+          <button id="exitButton" class="ghost-button hidden">Return to Corridor</button>
+        </div>
+      </aside>
+
+      <button
+        id="infoToggle"
+        class="info-toggle"
+        type="button"
+        aria-pressed="false"
+        aria-label="Hide information panels"
+      >
+        Hide Info
+      </button>
+
+      <div class="timeline" id="timeline"></div>
+
+      <div class="instructions" id="instructions">
+        Click a portal, scroll through memories, or press Enter to enter the selected chapter. Press H to hide info.
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
