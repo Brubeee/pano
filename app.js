@@ -16,7 +16,7 @@ const chapterData = [
     ],
     color: "#d6aa67",
     mood: "#241812",
-    image: "assets/images/academics.png",
+    image: "academics.png",
     portal: { x: -0.58, y: -0.16, z: 0.88 }
   },
   {
@@ -36,7 +36,7 @@ const chapterData = [
     ],
     color: "#7e9ed7",
     mood: "#10172b",
-    image: "assets/images/mun.png",
+    image: "mun.png",
     portal: { x: -0.2, y: -0.28, z: 0.72 }
   },
   {
@@ -55,7 +55,7 @@ const chapterData = [
     ],
     color: "#ef8354",
     mood: "#1d0c12",
-    image: "assets/images/hackathon.png",
+    image: "hackathon.png",
     portal: { x: 0.2, y: -0.28, z: 0.72 }
   },
   {
@@ -74,7 +74,7 @@ const chapterData = [
     ],
     color: "#4ed0c6",
     mood: "#06191a",
-    image: "assets/images/reply.png",
+    image: "reply.png",
     portal: { x: 0.58, y: -0.16, z: 0.88 }
   },
   {
@@ -94,7 +94,7 @@ const chapterData = [
     ],
     color: "#b08dff",
     mood: "#170f24",
-    image: "assets/images/olympiad.png",
+    image: "olympiad.png",
     portal: { x: -0.38, y: 0.2, z: 0.58 }
   },
   {
@@ -114,7 +114,7 @@ const chapterData = [
     ],
     color: "#8ed081",
     mood: "#0c1b14",
-    image: "assets/images/career.png",
+    image: "career.png",
     portal: { x: 0.38, y: 0.2, z: 0.58 }
   }
 ];
